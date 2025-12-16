@@ -1,0 +1,86 @@
+<ion-header>
+  <ion-toolbar color="primary">
+   <!--  <ion-buttons slot="start">
+      <ion-menu-button></ion-menu-button>
+    </ion-buttons> -->
+    <ion-title>
+      Home
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+   <ion-slides >
+    <ion-slide>
+      <ion-card class="welcome-card">
+          <ion-img src="/assets/tes2.png"></ion-img>
+          <ion-card-header>
+            <ion-card-subtitle>Selamat Datang</ion-card-subtitle>
+            <ion-card-title>Selamat Menikmati Wisata Pada Kabupaten Hulu Sungai Selatan</ion-card-title>
+          </ion-card-header>
+          <ion-card-content>
+            <p>Kabupaten Hulu Sungai Selatan adalah salah satu kabupaten di Kalimantan Selatan, Indonesia. Ibukota sekaligus
+              pusat pemerintahan terletak di Kandangan. Hulu Sungai Selatan memiliki luas sekitar 1.703 km² </p>
+              <br>
+              <br>
+              <ion-label align="center">
+      Slide kesamping untuk memilih Menu -></ion-label>
+          </ion-card-content>
+        </ion-card>
+    </ion-slide>
+    <ion-slide>
+       <ion-card class="welcome-card">
+    <ion-card-header>
+      <ion-card-subtitle>Pilihan Menu</ion-card-subtitle>
+      <ion-card-title>Menu Utama User</ion-card-title>
+    </ion-card-header>
+    <ion-card-content>
+      <ion-row>
+          <ion-col (click)="showWisata()">
+             <ion-img src="/assets/Wisata.png"></ion-img>
+            <div>Wisata</div>
+          </ion-col>
+          <ion-col  (click)="showPenginapan()">
+            <ion-img src="/assets/Penginapan.png"></ion-img>
+            <div>Penginapan</div>
+          </ion-col>
+          <ion-col  (click)="showRm()">
+            <ion-img src="/assets/Rumah Makan.png"></ion-img>
+            <div>Rumah Makan</div>
+          </ion-col>
+        </ion-row>
+        <br>
+        <ion-row>
+          <ion-col >
+            <div></div>
+          </ion-col>
+          <ion-col  (click)="showFav()">
+            <ion-img src="/assets/fav.jpg"></ion-img>
+            <div>Wisata Favorit</div>
+          </ion-col>
+          <ion-col>
+            <div></div>
+          </ion-col>
+        </ion-row>
+        <br>
+        <ion-row>
+          <ion-col  (click)="showMap()">
+            <ion-img src="/assets/map3.png" height="100" width="100"></ion-img>
+            <div>Maps</div>
+          </ion-col>
+          <ion-col  (click)="showKontak()">
+            <ion-img src="/assets/contak.png" height="100" width="100"></ion-img>
+            <div>Kontak Penting</div>
+          </ion-col>
+        </ion-row>
+        <br>
+        <ion-button expand="block" color="primary" (click)="prosesLogout()">
+      <ion-icon slot="start" name="exit"></ion-icon>
+      <ion-label>Keluar</ion-label>
+    </ion-button>
+    </ion-card-content>
+  </ion-card>
+    </ion-slide>
+    
+  </ion-slides>  
+</ion-content>

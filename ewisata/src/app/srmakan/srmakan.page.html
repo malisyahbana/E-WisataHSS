@@ -1,0 +1,44 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Detail Rumah Makan</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+  <ion-card>
+    <img src="http://localhost/sigkdg/img/{{ foto }}" />
+    <ion-card-header>
+      <ion-card-subtitle>Rumah Makan</ion-card-subtitle>
+      <ion-card-title>{{ nama }}</ion-card-title>
+    </ion-card-header>
+    <ion-card-content>
+      <b>Alamat :</b> <br />
+      {{ alamat }}
+    </ion-card-content>
+    <ion-card-content>
+      <b>Keterangan :</b> <br />
+      {{ ket }}
+    </ion-card-content>
+    <ion-grid>
+      <ion-row>
+        <ion-col size="12">
+          <ion-button expand="block" (click)="showMap(
+                  idWt,
+                  nama,
+                  alamat,
+                  ket,
+                  foto,
+                  lat,
+                  lng
+                )">
+            <ion-icon slot="start" name="locate"></ion-icon>
+            <ion-label>Lokasi</ion-label>
+          </ion-button>
+        </ion-col>
+      </ion-row>
+    </ion-grid>
+  </ion-card>
+</ion-content>

@@ -1,0 +1,46 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>daftar</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+  <ion-list>
+    <ion-item>
+      <ion-label position="floating">Nama Lengkap</ion-label>
+      <ion-input type="text" [(ngModel)]="nama"></ion-input>
+    </ion-item>
+    <ion-item>
+      <ion-label position="floating">Telpon</ion-label>
+      <ion-input type="text" [(ngModel)]="telp"></ion-input>
+    </ion-item>
+    <ion-item>
+      <ion-label position="floating"></ion-label>
+      <ion-input type="date" [(ngModel)]="tanggal"></ion-input>
+    </ion-item>
+    <ion-item>
+      <ion-label position="floating">Username</ion-label>
+      <ion-input type="text" [(ngModel)]="username"></ion-input>
+    </ion-item>
+    <ion-item>
+      <ion-label position="floating">Password</ion-label>
+      <ion-input type="password" [(ngModel)]="password"></ion-input>
+    </ion-item>
+    <ion-item>
+      <ion-label position="floating">Konfirmasi Password</ion-label>
+      <ion-input type="password" [(ngModel)]="confirm_password"></ion-input>
+    </ion-item>
+    <ion-item>
+      <ion-label position="floating">Status</ion-label>
+      <ion-select placeholder="Pilih Status" [(ngModel)]="status">
+        <ion-select-option value="Wisatwan Lokal">Wisatwan Lokal</ion-select-option>
+        <ion-select-option value="Wisatwan Luar">wisatawan Luar</ion-select-option>
+      </ion-select>
+    </ion-item>
+  </ion-list>
+
+  <div>
+    <ion-button expand="block" padding color="tertiary" (click)="prosesRegister()">Register</ion-button>
+    <ion-button expand="block" padding color="tertiary" fill="outline" (click)="formLogin()">Sign In</ion-button>
+  </div>
+</ion-content>

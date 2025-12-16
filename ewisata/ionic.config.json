@@ -1,0 +1,7 @@
+{
+  "name": "ionsig",
+  "integrations": {
+    "cordova": {}
+  },
+  "type": "angular"
+}

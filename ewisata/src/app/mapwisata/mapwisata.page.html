@@ -1,0 +1,22 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-buttons slot="start">
+      <ion-menu-button></ion-menu-button>
+    </ion-buttons>
+    <ion-title>Direction Map Wisata</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+  <div #map id="map" style="height:93%"></div>
+  <form >
+
+   <!--  <ion-input formControlName="lat" [(ngModel)]="lat" hidden></ion-input>
+    <ion-input formControlName="lng" [(ngModel)]="lng" hidden></ion-input> -->
+
+    <ion-button expand="block" color="primary" (click)="directToDestination(lat,lng)">
+      <ion-icon slot="start" name="navigate"></ion-icon>
+      <ion-label>Navigasi Lokasi</ion-label>
+    </ion-button>
+  </form>
+</ion-content>
