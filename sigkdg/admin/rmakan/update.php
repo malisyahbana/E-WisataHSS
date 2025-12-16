@@ -162,7 +162,7 @@ include "loc_mod.php";
     <script>
         var saved_markers = <?= get_saved_locations() ?>;
         var user_location = [115.266670, -2.783330];
-        mapboxgl.accessToken = 'pk.eyJ1IjoiYWxpc3lhaGJhbmEiLCJhIjoiY2p2cGNrc2x4MW10ajN5bXUzcGU2ZWYxaSJ9.-4aWxoXv2GIkMaYCP8mW-A';
+        mapboxgl.accessToken = '******************************************************************************************';
         var map = new mapboxgl.Map({
             container: 'map',
             style: 'mapbox://styles/mapbox/streets-v9',

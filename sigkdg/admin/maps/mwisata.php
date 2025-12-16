@@ -19,7 +19,7 @@ include_once '../../header.php';
 
 <?php include_once '../../footer.php'; ?>
 
-<script type="text/javascript" src="http://maps.google.com/maps/api/js?key=AIzaSyD84ST3FIRNNVS1CEm_IE9KoR-lAIw8OPo&sensor=false"></script>
+<script type="text/javascript" src="http://maps.google.com/maps/api/js?key=dadadasdadasdadadadadadadadadaryryryryrtyrtyrtyr=false"></script>
 
 <script>
     var marker;

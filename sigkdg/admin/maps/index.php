@@ -29,7 +29,7 @@ include_once "../../header.php";
 
 <div id="map" style="height: 500px"></div>
 
-<script type="text/javascript" src="http://maps.google.com/maps/api/js?key=AIzaSyD84ST3FIRNNVS1CEm_IE9KoR-lAIw8OPo&sensor=false"></script>
+<script type="text/javascript" src="http://maps.google.com/maps/api/js?key=uououououououououououoouououououououououououou=false"></script>
 
 <script>
     var marker;
